@@ -1,0 +1,286 @@
+# CCITBook Web Application
+
+## Project Description
+
+CCITBook is a mobile-responsive social media web application
+developed using HTML, CSS, and JavaScript.
+
+The application features a Facebook-inspired interface where
+users can view posts, interact with content, check notifications,
+and navigate between different screens.
+
+This project focuses on implementing clickable PostCards,
+improving notification icons, and creating a dynamic Like counter
+on the DetailScreen.
+
+## Objectives
+
+- To design a functional social media web interface.
+- To implement clickable PostCards that open a DetailScreen.
+- To improve the notification icon using a person icon.
+- To implement a dynamic Like counter.
+- To create functional navigation between screens.
+- To develop a responsive layout using HTML, CSS, and JavaScript.
+
+## Technologies Used
+
+- HTML5 - Website structure
+- CSS3 - Styling and responsive layout
+- JavaScript - Interactive functionality
+- Visual Studio Code - Code editor
+- GitHub - Version control and repository hosting
+
+## Project Structure
+
+```text
+CCITBook/
+│
+├── index.html
+├── style.css
+├── script.js
+├── README.md
+│
+└── assets/
+    └── dog.jpg
+```
+
+## Features
+
+### 1. Home Screen
+
+The Home Screen displays a social media news feed.
+
+Features include:
+
+- CCITBook application header
+- User profile information
+- Post descriptions
+- Post images
+- Like button
+- Comment button
+- Share button
+- Clickable PostCards
+
+### 2. Clickable PostCard
+
+Users can click a PostCard to open the DetailScreen.
+
+The DetailScreen displays:
+
+- User information
+- Post image
+- Post description
+- Like counter
+- Comment section
+- Share button
+- Back button
+
+### 3. Notification Screen
+
+The Notification Screen displays sample notifications.
+
+Features include:
+
+- Notification title
+- Person/profile icon
+- Notification information
+- Clickable notification card
+
+Clicking a notification opens the DetailScreen.
+
+### 4. DetailScreen
+
+The DetailScreen displays the selected post.
+
+Users can:
+
+- View post information
+- View the post image
+- Like or unlike the post
+- Write comments
+- Share the post
+- Return to the previous screen
+
+### 5. Dynamic Like Counter
+
+The application starts with 2000 likes.
+
+When the Like button is clicked:
+
+- The counter increases from 2000 to 2001.
+- The Like button changes its appearance.
+- Clicking the button again removes the like.
+- The counter decreases from 2001 to 2000.
+- The updated count appears on both Home and DetailScreen.
+
+### 6. Comment Functionality
+
+Users can:
+
+- Click the Comment button.
+- Enter a comment.
+- Submit comments using the Send button.
+- Press Enter to submit a comment.
+- View submitted comments.
+
+### 7. Bottom Navigation
+
+The application includes three navigation buttons:
+
+- Home
+- Notification
+- Profile
+
+The selected navigation button is highlighted.
+
+## Enhancement Instructions
+
+### Enhancement 1: Clickable PostCard
+
+Make the PostCard clickable, similar to the Notification card.
+
+Implementation:
+
+- Added an onclick event to the PostCard.
+- Clicking the PostCard calls the openDetail() function.
+- The application displays the DetailScreen.
+
+### Enhancement 2: Notification Icon
+
+Revise the Notification icon using a person/profile icon.
+
+Implementation:
+
+- Replaced the previous notification icon.
+- Used a person icon in the navigation interface.
+
+### Enhancement 3: Dynamic Like Counter
+
+Increase the number of likes on DetailScreen when the
+Like button is clicked.
+
+Implementation:
+
+- Created a JavaScript variable to store the like count.
+- Added a likePost() function.
+- Updated the counter dynamically.
+- Synchronized the Like counter between Home and DetailScreen.
+
+## Installation Instructions
+
+### Step 1: Download the Project
+
+Download or clone the GitHub repository.
+
+### Step 2: Open Visual Studio Code
+
+Open the CCITBook project folder in Visual Studio Code.
+
+### Step 3: Check the Required Files
+
+Make sure the following files exist:
+
+- index.html
+- style.css
+- script.js
+- README.md
+- assets/dog.jpg
+
+### Step 4: Run the Application
+
+1. Open index.html.
+2. Right-click the file.
+3. Select "Open with Live Server".
+4. The application will open in your browser.
+
+Alternatively, open index.html directly in a web browser.
+
+## How to Use
+
+### Home Screen
+
+1. Open the application.
+2. View the available posts.
+3. Click a PostCard to open the DetailScreen.
+
+### Notification Screen
+
+1. Click the Notification icon.
+2. View the sample notification.
+3. Click the notification card.
+4. The DetailScreen will open.
+
+### Like a Post
+
+1. Open the DetailScreen.
+2. Click the Like button.
+3. The counter increases by one.
+4. Click again to remove the like.
+
+### Comment on a Post
+
+1. Open the DetailScreen.
+2. Click Comment.
+3. Type your comment.
+4. Click Send or press Enter.
+
+### Return to Previous Screen
+
+Click the Back button on DetailScreen.
+
+## Responsive Design
+
+The application is designed for different screen sizes.
+
+Supported devices include:
+
+- Android smartphones
+- iPhones
+- Tablets
+- Laptops
+- Desktop computers
+
+The interface uses a mobile-friendly layout.
+
+## Limitations
+
+- The application is a frontend demonstration.
+- No database is connected.
+- Likes reset when the webpage reloads.
+- Comments are not permanently saved.
+- Notifications contain sample data.
+- The application does not connect to a real social media server.
+- The sample posts share one DetailScreen.
+
+## Future Enhancements
+
+- Add user authentication.
+- Connect the application to a database.
+- Implement real-time notifications.
+- Add multiple DetailScreens for different posts.
+- Save likes and comments permanently.
+- Add profile editing.
+- Allow users to upload images.
+- Implement dark mode.
+
+## Conclusion
+
+The CCITBook Web Application demonstrates the development
+of an interactive and responsive social media interface
+using HTML, CSS, and JavaScript.
+
+The project successfully implements clickable PostCards,
+a revised Notification icon, and a dynamic Like counter.
+
+These enhancements improve navigation, user interaction,
+and the overall functionality of the application.
+
+## Developer
+
+**Name:** Angelo Pey A. Uy
+
+**Project Name:** CCITBook
+
+**Project Type:** Web Development
+
+**Programming Languages:** HTML, CSS, JavaScript
